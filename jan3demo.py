@@ -9,6 +9,7 @@ data=[
 
 columns = ["id","name"]
 
+
 df = spark.createDataFrame(data, columns)
 df.printSchema()
 
